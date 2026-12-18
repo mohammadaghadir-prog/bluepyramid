@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-17T08:32:37Z",
+  "checked": "2026-12-18T08:25:30Z",
   "window": [
     "2026-12-01",
     "2027-02-28"
   ],
-  "events": 23,
+  "events": 22,
   "sources": {
     "fed": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "ecb": {
       "ok": true,
-      "events": 17
+      "events": 16
     },
     "bea": {
       "ok": true,
