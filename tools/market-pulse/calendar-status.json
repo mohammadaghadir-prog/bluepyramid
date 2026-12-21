@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T08:18:43Z",
+  "checked": "2026-12-21T09:04:38Z",
   "window": [
     "2026-12-01",
     "2027-02-28"
@@ -15,8 +15,9 @@
       "events": 16
     },
     "bea": {
-      "ok": true,
-      "events": 46
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "fallback_events": 3
     },
     "bls": {
       "ok": true,
